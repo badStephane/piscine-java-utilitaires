@@ -1,0 +1,83 @@
+{
+     "java-intro": [
+          "HelloWorld",
+          "IntOperations",
+          "FloatOperations",
+          "IsEven",
+          "Chifoumi",
+          "StringLength",
+          "StringConcat",
+          "StringContains",
+          "StringReplace",
+          "CleanExtract",
+          "Palindrome",
+          "ComputeArray"
+     ],
+     "io-args": [
+          "DoOp",
+          "SortArgs",
+          "Cat",
+          "CatInFile",
+          "Capitalize",
+          "FileManager",
+          "FileSearch"
+     ],
+     "oop1": [
+          "StarProperties",
+          "StarConstructors",
+          "StarGetters",
+          "StarStatic",
+          "StarUtils",
+          "StarInheritance",
+          "StarOverride",
+          "StarPlanet",
+          "StarGalaxy",
+          "StarMass"
+     ],
+     "jart": [],
+     "oop2": [
+          "AdventureCharacter",
+          "AdventureUtils",
+          "AdventureMonster",
+          "AdventureInterface",
+          "AdventureSorcerer",
+          "AdventureTemplar",
+          "AdventureAbstract",
+          "AdventureWeapon",
+          "AdventureException",
+          "AdventureCatch"
+     ],
+     "java-structures": [
+          "ListContains",
+          "ListEquals",
+          "ListSearchIndex",
+          "SortList",
+          "MapInventory",
+          "MapEquals",
+          "SetOperations",
+          "SetEquals",
+          "StreamCollect",
+          "StreamMap",
+          "StreamReduce",
+          "KeepTheChange",
+          "Wedding",
+          "WeddingComplex"
+     ],
+     "jaikin": [],
+     "standard-lib": [
+          "ParseDate",
+          "FormatDate",
+          "RegexMatch",
+          "RegexReplace",
+          "DifferenceBetweenDate"
+     ],
+     "design-patterns": [
+          "Singleton",
+          "Factory",
+          "Builder",
+          "Decorator",
+          "Strategy",
+          "Observer"
+     ],
+     "jraffic": []
+}
