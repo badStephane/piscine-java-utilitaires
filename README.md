@@ -90,8 +90,8 @@ Utilisez la commande suivante pour créer l'exercice `Chifoumi` :
 Cette commande va :
 
 - Créer un répertoire nommé `Chifoumi`.
-- Générer un fichier `Chifoumi/Chifoumi.java` avec une classe Java de base.
-- Générer un fichier `Chifoumi/ExerciseRunner.java` pour tester l'exercice.
+- Générer un fichier `Chifoumi/Chifoumi.java` avec une classe Java de base et y mettre ce qui est dans le README.md.
+- Générer un fichier `Chifoumi/ExerciseRunner.java` avec comme contenu ce qui se trouve dans le README.md pour tester l'exercice.
 
 ## 2. Compiler l'exercice `Chifoumi`
 
