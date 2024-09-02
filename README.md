@@ -111,9 +111,22 @@ Exécutez le fichier `ExerciseRunner.java` pour tester votre code :
      make EXERCISE_NAME=Chifoumi run
 ```
 
+## 4. Compiler et executer en même temps
+
+```bash
+     make EXERCISE_NAME=Chifoumi
+```
+
+## 5. Commit l'exercice
+
+```bash
+     make EXERCISE_NAME=Chifoumi git
+```     
+
+
 Cette commande va exécuter le code Java compilé.
 
-## 4. Organiser les fichiers avec `move.js`
+## 6. Organiser les fichiers avec `move.js`
 
 Si vous avez plusieurs exercices et que vous voulez les organiser par quêtes, vous pouvez utiliser le script `move.js`.
 
@@ -158,7 +171,7 @@ public class ExerciseRunner {
 }
 ```
 
-## 5. Vérifier les résultats
+## 7. Vérifier les résultats
 
 Après avoir exécuté le script avec la commande `make EXERCISE_NAME=Chifoumi run`, vous devriez voir le résultat dans le terminal, qui pourrait ressembler à :
 
@@ -168,7 +181,7 @@ SCISSOR
 ROCK
 ```
 
-## 6. Organiser les fichiers dans des répertoires
+## 8. Organiser les fichiers dans des répertoires
 
 Si vous avez un fichier `allQuests.json` qui contient la structure des quêtes et des exercices, vous pouvez exécuter le script `move.js` pour organiser les exercices dans leurs répertoires respectifs.
 
